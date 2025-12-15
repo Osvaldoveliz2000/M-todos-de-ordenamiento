@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\bin\Debug\net8.0\Métodos de ordenamiento.exe
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\bin\Debug\net8.0\Métodos de ordenamiento.deps.json
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\bin\Debug\net8.0\Métodos de ordenamiento.runtimeconfig.json
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\bin\Debug\net8.0\Métodos de ordenamiento.dll
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\bin\Debug\net8.0\Métodos de ordenamiento.pdb
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.dll
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\refint\Métodos de ordenamiento.dll
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.pdb
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\Métodos de ordenamiento.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Métodos de ordenamiento\obj\Debug\net8.0\ref\Métodos de ordenamiento.dll
